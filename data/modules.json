@@ -1,0 +1,872 @@
+{
+ "total": 107,
+ "categories": [
+  "Crystal PvP",
+  "Combat",
+  "Movement",
+  "Survival",
+  "Visuals",
+  "HUD",
+  "Cosmetics",
+  "Music",
+  "Utility"
+ ],
+ "modules": [
+  {
+   "category": "Crystal PvP",
+   "name": "AnchorMacro",
+   "desc": "Places, charges and detonates respawn anchors.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "AutoCrystal",
+   "desc": "Places and breaks crystals for you, with a server-aware optimiser.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "AutoCrystalPvP",
+   "desc": "Full crystal rotation tuned for duels rather than raw speed.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "AutoHitCrystal",
+   "desc": "Breaks crystals the moment they are placed near you.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "BreachSwap",
+   "desc": "Swaps to a breaching setup when their armour opens up.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "SafeAnchor",
+   "desc": "Blocks anchor placements that would blow you up.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Crystal PvP",
+   "name": "TotemTracker",
+   "desc": "Counts totem pops on everyone around you.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "AimAssist",
+   "desc": "Gentle aim correction towards your current target.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Armour warning",
+   "desc": "Warns before a piece of armour breaks.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "Combat",
+   "name": "AutoMace",
+   "desc": "Times mace hits for the fall damage multiplier.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "CombatCoach",
+   "desc": "Live coaching notes on what you missed in a fight.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Crosshair mark",
+   "desc": "Marks the crosshair while a player is under it and in reach.",
+   "default": "on",
+   "key": "none",
+   "settings": 4
+  },
+  {
+   "category": "Combat",
+   "name": "Crystal optimizer",
+   "desc": "Crystals you break vanish at once instead of after your ping. Servers can switch it off.",
+   "default": "on",
+   "key": "none",
+   "settings": 1
+  },
+  {
+   "category": "Combat",
+   "name": "Custom crosshair",
+   "desc": "Replaces the crosshair with your own shape or picture, with a hit marker.",
+   "default": "off",
+   "key": "none",
+   "settings": 18
+  },
+  {
+   "category": "Combat",
+   "name": "Damage numbers",
+   "desc": "Numbers fly off whoever loses health near you.",
+   "default": "on",
+   "key": "none",
+   "settings": 4
+  },
+  {
+   "category": "Combat",
+   "name": "ElytraMaceBot",
+   "desc": "Rocket up, dive, mace smash — then repeat.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "GrimSync",
+   "desc": "Keeps movement in step with strict anticheat timing.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Hit effects",
+   "desc": "Sparks, bursts and the colour entities flash when hurt.",
+   "default": "on",
+   "key": "none",
+   "settings": 8
+  },
+  {
+   "category": "Combat",
+   "name": "Hit sound",
+   "desc": "Click, bell, bass, glass or pop when you hit, only for your ears.",
+   "default": "off",
+   "key": "none",
+   "settings": 5
+  },
+  {
+   "category": "Combat",
+   "name": "Hitboxes",
+   "desc": "Thin boxes around entities; the one under your crosshair changes colour.",
+   "default": "on",
+   "key": "none",
+   "settings": 13
+  },
+  {
+   "category": "Combat",
+   "name": "Instant crystals",
+   "desc": "Draws the crystal you place right away, until the server's real one arrives (visual only).",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "JumpReset",
+   "desc": "Jumps to reset knockback while trading hits.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Kill effect",
+   "desc": "Lightning, shattering glass, a rising soul, a black hole or a firework where your opponent falls.",
+   "default": "on",
+   "key": "none",
+   "settings": 8
+  },
+  {
+   "category": "Combat",
+   "name": "LegitAura",
+   "desc": "Attacks what you are already looking at, within reach.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "LungeMacro",
+   "desc": "Closes distance with a timed lunge.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Practice bot",
+   "desc": "A dummy with armour and totems to train on. Your own worlds only.",
+   "default": "off",
+   "key": "none",
+   "settings": 5
+  },
+  {
+   "category": "Combat",
+   "name": "STap",
+   "desc": "Sprint-taps to keep knockback in your favour.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "Shield status",
+   "desc": "Shows your shield as raised at once instead of after the short delay (visual only).",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Combat",
+   "name": "ShieldBreaker",
+   "desc": "Axes their shield down on cue.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Movement",
+   "name": "Fly",
+   "desc": "Free flight. Your own worlds and permitted servers only.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Movement",
+   "name": "Freecam",
+   "desc": "Detach the camera and look around without moving.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Movement",
+   "name": "Freelook",
+   "desc": "Look around freely while you keep running forward.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Movement",
+   "name": "NoDelay",
+   "desc": "Removes the client-side pause between actions.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "AutoLog",
+   "desc": "Disconnects when your health drops past a threshold.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "AutoRespawn",
+   "desc": "Respawns the instant you die.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "AutoTotem",
+   "desc": "Keeps a totem in your off-hand, always.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "DurabilityAlert",
+   "desc": "Warns before gear breaks mid-fight.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "FastXP",
+   "desc": "Throws bottles efficiently to mend your gear.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Survival",
+   "name": "PearlCatch",
+   "desc": "Catches pearls thrown at you before they land.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Visuals",
+   "name": "Ambience",
+   "desc": "Fireflies, snow, petals, runes and more drift around you.",
+   "default": "off",
+   "key": "none",
+   "settings": 9
+  },
+  {
+   "category": "Visuals",
+   "name": "Block outline",
+   "desc": "Coloured outline that glides from block to block.",
+   "default": "on",
+   "key": "none",
+   "settings": 7
+  },
+  {
+   "category": "Visuals",
+   "name": "Clear view",
+   "desc": "Low fire, low shield, smaller totem pop, no hurt shake.",
+   "default": "on",
+   "key": "none",
+   "settings": 5
+  },
+  {
+   "category": "Visuals",
+   "name": "Contrails",
+   "desc": "Streams trail from you when gliding or falling fast.",
+   "default": "off",
+   "key": "none",
+   "settings": 9
+  },
+  {
+   "category": "Visuals",
+   "name": "Footsteps",
+   "desc": "Glowing prints, flowers, frost or fire where you walk.",
+   "default": "off",
+   "key": "none",
+   "settings": 8
+  },
+  {
+   "category": "Visuals",
+   "name": "Fullbright",
+   "desc": "Lights up dark places.",
+   "default": "off",
+   "key": "G",
+   "settings": 0
+  },
+  {
+   "category": "Visuals",
+   "name": "Glint colour",
+   "desc": "Recolours, speeds up, dims or hides the enchantment shine, for items and armour apart.",
+   "default": "off",
+   "key": "none",
+   "settings": 8
+  },
+  {
+   "category": "Visuals",
+   "name": "Item physics",
+   "desc": "Dropped items tumble as they fall and lie flat on the ground.",
+   "default": "off",
+   "key": "none",
+   "settings": 4
+  },
+  {
+   "category": "Visuals",
+   "name": "Jump circles",
+   "desc": "A ring, rune or burst on the ground where you jump.",
+   "default": "on",
+   "key": "none",
+   "settings": 7
+  },
+  {
+   "category": "Visuals",
+   "name": "Moments",
+   "desc": "Effects for totem pops, pearl landings, crystal blasts and level ups.",
+   "default": "off",
+   "key": "none",
+   "settings": 20
+  },
+  {
+   "category": "Visuals",
+   "name": "Motion blur",
+   "desc": "Blends in the last frames; the same strength at any frame rate.",
+   "default": "off",
+   "key": "none",
+   "settings": 1
+  },
+  {
+   "category": "Visuals",
+   "name": "Place and break",
+   "desc": "A short animation on blocks you place and break.",
+   "default": "off",
+   "key": "none",
+   "settings": 10
+  },
+  {
+   "category": "Visuals",
+   "name": "Projectile trails",
+   "desc": "Trails behind your own arrows, pearls, wind charges and tridents.",
+   "default": "off",
+   "key": "none",
+   "settings": 10
+  },
+  {
+   "category": "Visuals",
+   "name": "Shader",
+   "desc": "Bloom and colours over the whole picture, and better water, light, leaves and rain in the world.",
+   "default": "on",
+   "key": "none",
+   "settings": 26
+  },
+  {
+   "category": "Visuals",
+   "name": "Sky",
+   "desc": "Fifteen moving skies: aurora, black hole, koi pond, jellyfish, clockwork and more.",
+   "default": "on",
+   "key": "none",
+   "settings": 10
+  },
+  {
+   "category": "Visuals",
+   "name": "Swing and use",
+   "desc": "How your hands swing, eat and switch items in first person; looks only.",
+   "default": "off",
+   "key": "none",
+   "settings": 10
+  },
+  {
+   "category": "Visuals",
+   "name": "Target ring",
+   "desc": "A ring of light travels up and down the player you are fighting.",
+   "default": "on",
+   "key": "none",
+   "settings": 4
+  },
+  {
+   "category": "Visuals",
+   "name": "Trail",
+   "desc": "Ribbons, sparks, hearts and more follow you.",
+   "default": "off",
+   "key": "none",
+   "settings": 11
+  },
+  {
+   "category": "Visuals",
+   "name": "View model",
+   "desc": "Place, turn and scale the item in your hand.",
+   "default": "off",
+   "key": "none",
+   "settings": 9
+  },
+  {
+   "category": "HUD",
+   "name": "Armour",
+   "desc": "Your armour with durability.",
+   "default": "on",
+   "key": "none",
+   "settings": 18
+  },
+  {
+   "category": "HUD",
+   "name": "CPS",
+   "desc": "Clicks per second, left and right.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Chat",
+   "desc": "Smoother chat with time stamps, stacked repeats, your name highlighted and click to copy.",
+   "default": "off",
+   "key": "none",
+   "settings": 11
+  },
+  {
+   "category": "HUD",
+   "name": "Combo",
+   "desc": "Hits in a row without being hit.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Coordinates",
+   "desc": "Position and direction.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Effects",
+   "desc": "Potion effects with time left; replaces the vanilla icons.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "FPS",
+   "desc": "Frames per second.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Game HUD",
+   "desc": "Size, place and background of the scoreboard, boss bar, player list and titles.",
+   "default": "off",
+   "key": "none",
+   "settings": 13
+  },
+  {
+   "category": "HUD",
+   "name": "Hotbar",
+   "desc": "Smooth, styled hotbar with matching health, hunger, armour and air bars.",
+   "default": "off",
+   "key": "none",
+   "settings": 11
+  },
+  {
+   "category": "HUD",
+   "name": "Interface",
+   "desc": "Colours, glass and sizes of the menu and HUD.",
+   "default": "always on",
+   "key": "RShift",
+   "settings": 69
+  },
+  {
+   "category": "HUD",
+   "name": "Keystrokes",
+   "desc": "Movement keys and clicks per second.",
+   "default": "on",
+   "key": "none",
+   "settings": 18
+  },
+  {
+   "category": "HUD",
+   "name": "Minimap",
+   "desc": "Explored terrain around you, with waypoints. Shows no players or mobs.",
+   "default": "on",
+   "key": "none",
+   "settings": 19
+  },
+  {
+   "category": "HUD",
+   "name": "Module list",
+   "desc": "Names of everything switched on, longest first.",
+   "default": "off",
+   "key": "none",
+   "settings": 18
+  },
+  {
+   "category": "HUD",
+   "name": "Ping",
+   "desc": "Delay to the server.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Reach",
+   "desc": "Distance of your last hit, and the average.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Session",
+   "desc": "Time played with kills and deaths.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Speed",
+   "desc": "How fast you move.",
+   "default": "off",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Target",
+   "desc": "Who you are fighting: health, distance, gear, totem pops.",
+   "default": "on",
+   "key": "none",
+   "settings": 18
+  },
+  {
+   "category": "HUD",
+   "name": "Tooltips",
+   "desc": "Item boxes with rarity colours, durability and food values that scroll when too tall.",
+   "default": "off",
+   "key": "none",
+   "settings": 5
+  },
+  {
+   "category": "HUD",
+   "name": "Totems",
+   "desc": "Totems left in your inventory.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "HUD",
+   "name": "Watermark",
+   "desc": "The Aurora mark with a few numbers beside it.",
+   "default": "on",
+   "key": "none",
+   "settings": 20
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Aura",
+   "desc": "Rings, runes, crystals, blades, wisps and more moving around you.",
+   "default": "off",
+   "key": "none",
+   "settings": 60
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Cape",
+   "desc": "A cape that hangs, streams and settles as you move.",
+   "default": "off",
+   "key": "none",
+   "settings": 13
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Chams",
+   "desc": "Players in glow, galaxy, metal, glass and more; never visible through walls.",
+   "default": "off",
+   "key": "none",
+   "settings": 11
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Crystal chams",
+   "desc": "End crystals in the material you choose.",
+   "default": "on",
+   "key": "none",
+   "settings": 10
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Dimensions",
+   "desc": "Transforms the world: running code, a white void that cracks under your feet, pastel blocks with faces and more.",
+   "default": "off",
+   "key": "none",
+   "settings": 27
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Emotes",
+   "desc": "Wave, dance, sit and more on your own player. Others do not see it.",
+   "default": "off",
+   "key": "none",
+   "settings": 15
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Hand chams",
+   "desc": "Your own arm in first person.",
+   "default": "off",
+   "key": "none",
+   "settings": 8
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Headwear",
+   "desc": "Hats, crowns, ears, horns and halos for your head.",
+   "default": "off",
+   "key": "none",
+   "settings": 19
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Knives",
+   "desc": "Turns your sword into a knife with its own finish, draw, slash and inspect moves.",
+   "default": "on",
+   "key": "none",
+   "settings": 15
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Pet",
+   "desc": "A small companion that follows you. Only you can see it.",
+   "default": "off",
+   "key": "none",
+   "settings": 19
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Sword overlay",
+   "desc": "Paints your sword with a moving material, or swaps it for a 3D blade.",
+   "default": "on",
+   "key": "none",
+   "settings": 14
+  },
+  {
+   "category": "Cosmetics",
+   "name": "Wings",
+   "desc": "Thirteen kinds of wings that breathe, beat and fold with you.",
+   "default": "on",
+   "key": "none",
+   "settings": 31
+  },
+  {
+   "category": "Music",
+   "name": "Lyrics",
+   "desc": "Lyrics of the current song on the ground, in the sky, around you or on screen.",
+   "default": "on",
+   "key": "none",
+   "settings": 32
+  },
+  {
+   "category": "Music",
+   "name": "Music",
+   "desc": "Keys to pause, change, rewind and fast-forward the song.",
+   "default": "on",
+   "key": "none",
+   "settings": 9
+  },
+  {
+   "category": "Music",
+   "name": "Now playing",
+   "desc": "Cover, title and progress of the current song.",
+   "default": "on",
+   "key": "none",
+   "settings": 17
+  },
+  {
+   "category": "Utility",
+   "name": "AutoTool",
+   "desc": "Switches to the right tool for the block.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Utility",
+   "name": "FakeLag",
+   "desc": "Holds your packets briefly to disguise your position.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Utility",
+   "name": "Freelook",
+   "desc": "Look around without turning. Some servers do not allow this; check their rules.",
+   "default": "off",
+   "key": "none",
+   "settings": 1
+  },
+  {
+   "category": "Utility",
+   "name": "Name hider",
+   "desc": "Shows another name instead of yours, for recordings. Only on your screen.",
+   "default": "off",
+   "key": "none",
+   "settings": 1
+  },
+  {
+   "category": "Utility",
+   "name": "Saturation",
+   "desc": "Hidden saturation shown on the food bar, with a preview of what you hold.",
+   "default": "on",
+   "key": "none",
+   "settings": 2
+  },
+  {
+   "category": "Utility",
+   "name": "Shulker preview",
+   "desc": "Shows what is inside a shulker box in its tooltip.",
+   "default": "on",
+   "key": "none",
+   "settings": 1
+  },
+  {
+   "category": "Utility",
+   "name": "SoundDetector",
+   "desc": "Hears players you cannot see yet.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Utility",
+   "name": "StaffDetector",
+   "desc": "Flags staff joining the server.",
+   "default": "off",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Utility",
+   "name": "Tier tags",
+   "desc": "Shows PvP tiers from mctiers.net beside player names.",
+   "default": "on",
+   "key": "none",
+   "settings": 2
+  },
+  {
+   "category": "Utility",
+   "name": "Toggle sprint",
+   "desc": "Holds the sprint key for you.",
+   "default": "on",
+   "key": "none",
+   "settings": 0
+  },
+  {
+   "category": "Utility",
+   "name": "Waypoints",
+   "desc": "Marks places in the world, on the minimap and on the map.",
+   "default": "on",
+   "key": "none",
+   "settings": 5
+  },
+  {
+   "category": "Utility",
+   "name": "XP clumps",
+   "desc": "Joins experience orbs into one to save frames. Your own worlds only.",
+   "default": "on",
+   "key": "none",
+   "settings": 2
+  },
+  {
+   "category": "Utility",
+   "name": "Zoom",
+   "desc": "Hold a key to look closer.",
+   "default": "on",
+   "key": "none",
+   "settings": 4
+  }
+ ]
+}
