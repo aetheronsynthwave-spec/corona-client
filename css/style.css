@@ -55,10 +55,12 @@ h1,h2,h3,h4{font-family:'Space Grotesk','Inter',sans-serif;line-height:1.08;marg
 
 /* ---------- custom cursor ---------- */
 .cursor,.cursor-dot{position:fixed;top:0;left:0;z-index:900;pointer-events:none;border-radius:50%;
-  will-change:transform;margin-left:-50%;margin-top:-50%;display:none}
+  will-change:transform;margin-left:-50%;margin-top:-50%;display:none;opacity:0;
+  transition:opacity .3s ease}
 body.has-cursor .cursor,body.has-cursor .cursor-dot{display:block}
+body.cursor-live .cursor,body.cursor-live .cursor-dot{opacity:1}
 .cursor{width:34px;height:34px;border:1px solid rgba(92,242,196,.5);
-  transition:width .25s,height .25s,background .25s,border-color .25s}
+  transition:width .25s,height .25s,background .25s,border-color .25s,opacity .3s}
 .cursor.on{width:52px;height:52px;background:rgba(92,242,196,.1);border-color:rgba(92,242,196,.8)}
 .cursor.play{width:74px;height:74px;background:rgba(139,123,255,.14);border-color:rgba(139,123,255,.75)}
 .cursor-dot{width:5px;height:5px;background:var(--teal)}

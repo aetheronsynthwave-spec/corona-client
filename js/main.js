@@ -193,7 +193,15 @@
     const cur = $('#cursor'), dot = $('#cursorDot');
     const p = { x: innerWidth / 2, y: innerHeight / 2, tx: innerWidth / 2, ty: innerHeight / 2 };
 
+    let cursorLive = false;
     window.addEventListener('pointermove', e => {
+      if (!cursorLive) {
+        // jump to the pointer before showing, so it never flashes from a corner
+        cursorLive = true;
+        p.x = p.tx = e.clientX; p.y = p.ty = e.clientY;
+        cur.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+        document.body.classList.add('cursor-live');
+      }
       p.tx = e.clientX; p.ty = e.clientY;
       dot.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
     }, { passive: true });
