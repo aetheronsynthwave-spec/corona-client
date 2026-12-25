@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Corona Client — Minecraft 1.21.11 Crystal PvP & HvH</title>
+<meta name="description" content="Corona is a cinematic Minecraft 1.21.11 Fabric client built for Crystal PvP and HvH — 107 modules, a one-click GUI, custom skies, shaders and a fully styled HUD." />
+<meta name="theme-color" content="#07080c" />
+<meta property="og:title" content="Corona Client" />
+<meta property="og:description" content="Minecraft 1.21.11 Fabric client for Crystal PvP & HvH — 107 modules, custom skies, shaders and a styled HUD." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/poster.jpg" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="blob b3"></span>
+  <div class="grid-overlay"></div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="7" fill="none" stroke="url(#g)" stroke-width="2.4"/><g stroke="url(#g)" stroke-width="2.2" stroke-linecap="round"><line x1="16" y1="2" x2="16" y2="7"/><line x1="16" y1="25" x2="16" y2="30"/><line x1="2" y1="16" x2="7" y2="16"/><line x1="25" y1="16" x2="30" y2="16"/><line x1="6" y1="6" x2="9.5" y2="9.5"/><line x1="22.5" y1="22.5" x2="26" y2="26"/><line x1="26" y1="6" x2="22.5" y2="9.5"/><line x1="9.5" y1="22.5" x2="6" y2="26"/></g><defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32"><stop offset="0" stop-color="#5CF2C4"/><stop offset="1" stop-color="#8B7BFF"/></linearGradient></defs></svg>
+    <span>CORONA</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#features">Features</a>
+    <a href="#modules">Modules</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#download">Download</a>
+    <a class="nav-cta" href="https://github.com/aetheronsynthwave-spec/corona-client" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="badge">Minecraft 1.21.11 · Fabric</div>
+      <h1 class="hero-title">CORONA</h1>
+      <p class="hero-sub">A cinematic Crystal&nbsp;PvP &amp; HvH client. <span>107 modules</span>, a one-click GUI, custom skies, shaders and a fully styled HUD — all tuned for the fight.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#download">Download v1.0.0</a>
+        <a class="btn btn-ghost" href="#trailer">▶ Watch the trailer</a>
+      </div>
+      <ul class="stat-row">
+        <li><strong>107</strong><span>Modules</span></li>
+        <li><strong>1.21.11</strong><span>Minecraft</span></li>
+        <li><strong>Fabric</strong><span>Mod loader</span></li>
+        <li><strong>Crystal</strong><span>PvP &amp; HvH</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="trailer" id="trailer">
+    <div class="section-head">
+      <span class="eyebrow">In motion</span>
+      <h2>See it in a real fight</h2>
+      <p>Crystals, anchors, the Elytra&nbsp;Mace bot and the full GUI — captured in-game on a cinematic shader pack.</p>
+    </div>
+    <div class="video-frame">
+      <video controls preload="none" poster="assets/poster.jpg" playsinline>
+        <source src="assets/trailer.mp4" type="video/mp4" />
+        Your browser can't play this video. <a href="assets/trailer.mp4">Download it instead.</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="section-head">
+      <span class="eyebrow">What's inside</span>
+      <h2>Built for the matchup</h2>
+      <p>Six categories, right-click any module for its settings, middle-click to bind a key.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="f-card">
+        <div class="f-ico" style="--c:#FF7A8A">✦</div>
+        <h3>Crystal PvP</h3>
+        <p>AutoCrystal, AnchorMacro, SafeAnchor and a Crystal PvP bot that places, charges and detonates with optimised timing.</p>
+      </article>
+      <article class="f-card">
+        <div class="f-ico" style="--c:#5CF2C4">⚔</div>
+        <h3>Combat</h3>
+        <p>Hitboxes, damage numbers, armour warnings, kill effects, custom crosshair and a practice bot to train against.</p>
+      </article>
+      <article class="f-card">
+        <div class="f-ico" style="--c:#5CB8FF">➤</div>
+        <h3>Movement</h3>
+        <p>Elytra Mace bot — climb, dive, strike, repeat — plus the movement tools that keep you on the pressure.</p>
+      </article>
+      <article class="f-card">
+        <div class="f-ico" style="--c:#B99BFF">✶</div>
+        <h3>Visuals</h3>
+        <p>15 moving skies, a full post shader, target rings, trails, ambience and block-outline effects.</p>
+      </article>
+      <article class="f-card">
+        <div class="f-ico" style="--c:#6FC3FF">▤</div>
+        <h3>HUD</h3>
+        <p>Watermark, keystrokes, armour, target info, minimap, combo, reach — every element restyled and movable.</p>
+      </article>
+      <article class="f-card">
+        <div class="f-ico" style="--c:#E8D36B">⚙</div>
+        <h3>Utility</h3>
+        <p>AutoTotem, waypoints, detectors and quality-of-life tools, searchable from one clean menu.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="modules" id="modules">
+    <div class="section-head">
+      <span class="eyebrow">Signature modules</span>
+      <h2>The headliners</h2>
+    </div>
+    <div class="mod-layout">
+      <ul class="mod-list">
+        <li><b>AutoCrystal</b> — places and breaks crystals for you, server-aware optimiser.</li>
+        <li><b>Anchor Macro</b> — places, charges and detonates respawn anchors.</li>
+        <li><b>Crystal PvP Bot</b> — crystals, anchors and movement, handled.</li>
+        <li><b>Elytra Mace Bot</b> — rocket up, dive, mace smash.</li>
+        <li><b>AutoTotem</b> — keeps a totem in your off-hand, always.</li>
+        <li><b>Shield Breaker</b> — axes their shield down on cue.</li>
+        <li><b>Target HUD &amp; ESP</b> — boxes, tracers and live target info.</li>
+        <li><b>Custom Sky &amp; Shader</b> — aurora skies and cinematic colour grading.</li>
+      </ul>
+      <div class="mod-shots">
+        <figure><img src="assets/shot-crystal.jpg" alt="AutoCrystal in action" loading="lazy" /><figcaption>AutoCrystal — crystal placement &amp; breaks</figcaption></figure>
+        <figure><img src="assets/shot-anchor.jpg" alt="Anchor detonation" loading="lazy" /><figcaption>Anchor Macro — charge &amp; detonate</figcaption></figure>
+        <figure><img src="assets/shot-esp.jpg" alt="ESP and tracers" loading="lazy" /><figcaption>Target HUD — ESP &amp; tracers through walls</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="dl-card">
+      <span class="eyebrow">Get Corona</span>
+      <h2>Download &amp; install</h2>
+      <p class="dl-sub">Corona&nbsp;v1.0.0 for Minecraft&nbsp;1.21.11 on the Fabric loader.</p>
+      <div class="dl-cta">
+        <a class="btn btn-primary" href="https://github.com/aetheronsynthwave-spec/corona-client/releases" target="_blank" rel="noopener">Releases</a>
+        <a class="btn btn-ghost" href="https://github.com/aetheronsynthwave-spec/corona-client" target="_blank" rel="noopener">Source on GitHub</a>
+      </div>
+      <ol class="steps">
+        <li><span>1</span> Install <b>Fabric Loader</b> for Minecraft&nbsp;1.21.11 (needs Java&nbsp;21+).</li>
+        <li><span>2</span> Drop <b>corona-1.0.0.jar</b> into your <code>mods</code> folder.</li>
+        <li><span>3</span> Launch the game and press <b>Right&nbsp;Shift</b> to open the menu.</li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="foot-top">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#g"/><circle cx="16" cy="16" r="7" fill="none" stroke="#5CF2C4" stroke-width="2.4"/></svg>
+      <span>CORONA</span>
+    </div>
+    <nav class="foot-links">
+      <a href="#features">Features</a>
+      <a href="#modules">Modules</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#download">Download</a>
+    </nav>
+  </div>
+  <p class="disclaimer">Corona is a client modification for Minecraft Java Edition. Use only on servers that allow it, and follow your server's rules — some features are not permitted everywhere. Not affiliated with Mojang or Microsoft.</p>
+  <p class="copy">© 2026 Corona Client · built for 1.21.11 · Fabric</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
