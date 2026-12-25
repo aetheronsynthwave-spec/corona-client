@@ -190,7 +190,7 @@
    * ---------------------------------------------------- */
   if (fine && !reduced) {
     document.body.classList.add('has-cursor');
-    const cur = $('#cursor'), dot = $('#cursorDot');
+    const cur = $('#cursor');
     const p = { x: innerWidth / 2, y: innerHeight / 2, tx: innerWidth / 2, ty: innerHeight / 2 };
 
     let cursorLive = false;
@@ -203,7 +203,6 @@
         document.body.classList.add('cursor-live');
       }
       p.tx = e.clientX; p.ty = e.clientY;
-      dot.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
     }, { passive: true });
 
     (function loop() {
